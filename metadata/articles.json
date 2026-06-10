@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b0629d5646f510a3",
+    "title": "三重乌云",
+    "account": "戴汨",
+    "published_at": "2026-06-03",
+    "source_url": "https://mp.weixin.qq.com/s/RGYUZociIp_PE4MV00RoTg",
+    "article_path": "articles/2026-06-03_戴汨_三重乌云.md",
+    "asset_paths": [],
+    "imported_at": "2026-06-09T08:08:08",
+    "source": "wechat",
+    "label": "投资",
+    "wechat_label": "投资",
+    "x_label": ""
+  },
+  {
+    "id": "b09e62b3e3cbd0a7",
+    "title": "上涨我没份，挨打我一起",
+    "account": "gh_0f3f40f6ef3b",
+    "published_at": "2026-06-09",
+    "source_url": "https://mp.weixin.qq.com/s/hfpPDceJGJLF_KhWtukZAg",
+    "article_path": "articles/2026-06-09_gh_0f3f40f6ef3b_上涨我没份，挨打我一起.md",
+    "asset_paths": [
+      "../assets/2026-06-09_gh_0f3f40f6ef3b_上涨我没份，挨打我一起/001_1fe67e4911.jpg",
+      "../assets/2026-06-09_gh_0f3f40f6ef3b_上涨我没份，挨打我一起/002_4d8bc7c704.jpg"
+    ],
+    "imported_at": "2026-06-09T22:47:44",
+    "source": "wechat",
+    "label": "投资",
+    "wechat_label": "投资",
+    "x_label": ""
+  }
+]

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+metadata/*.log
+metadata/*-error.log
+
+.DS_Store

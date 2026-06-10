@@ -1,0 +1,31 @@
+Probe time: 2026-06-08 22:32:38
+WeChat root: /Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files
+
+Favorite database candidates:
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite.db
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite.db-shm
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite.db-wal
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite_fts.db
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite_fts.db-shm
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite_fts.db-wal
+
+favorite.db: /Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/db_storage/favorite/favorite.db
+Header:
+00000000: 0129 0629 e60c 96d4 182b 43b0 1944 202c  .).).....+C..D ,
+00000010: 31f7 dcfc 0f99 7a4d 562c 9dd5 0979 a374  1.....zMV,...y.t
+00000020: e71b 86be 8702 e39e ecfd b967 6c96 f7b7  ...........gl...
+00000030: 2f4f 3f08 125f afe1 bff8 a22d 6046 0468  /O?.._.....-`F.h
+
+sqlite3 check:
+Error: file is not a database
+
+Plain mp.weixin.qq.com URLs under favorite storage:
+
+Plain mp.weixin.qq.com URLs under broader WeChat files:
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2022-11/【例会分享】图标202210-min.pdf
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2026-04/hermes-podcast-extract.patch
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2022-08/蔡真真.pdf
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2022-01/The Year of MDH 前端周刊.pdf
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2022-07/蔡真真-17600691591.pdf
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/msg/file/2022-03/Module Federation.md
+/Users/mg20/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/leedj1986_fb9f/business/migrate/local/p/蔡真真.pdf

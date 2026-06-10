@@ -1,0 +1,9 @@
+{
+  "target_label": "投资",
+  "x_label": "x-bookmarks",
+  "x_user_id": "",
+  "x_bookmark_folder_id": "",
+  "download_images": true,
+  "archive_processed_inbox_files": true,
+  "request_delay_seconds": 1.0
+}
